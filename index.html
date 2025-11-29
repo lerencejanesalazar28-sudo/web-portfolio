@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Pawtastic 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1 class="logo">PAW<span>TASTIC </span></h1>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#tools">Tools</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <section class="banner fade-in">
+        <h3>Welcome to</h3>
+        <h1 class="title-anim">PAWTASTIC</h1>
+        <p>Where paws meet pixels — playful design, paw-some projects.</p>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title fade-in">About Us</h2>
+        <div class="about-container">
+            <div class="member card slide-up">
+                <img src="profile1.jpg" alt="Profile">
+                <h3>LERENCE JANE SALAZAR</h3>
+                <p class="role">Project Manager</p>
+                <p>Guiding the pack with playful creativity and reliable delivery.</p>
+            </div>
+            <div class="member card slide-up">
+                <img src="profile2.jpg" alt="Profile">
+                <h3>RHYZIA OQUENDO</h3>
+                <p class="role">UI/UX Designer</p>
+                <p>Designing friendly, warm interfaces inspired by paws and pets.</p>
+            </div>
+             <div class="member card slide-up">
+                <img src="profile3.jpg" alt="Profile">
+                <h3>FRANCINE ISABELLE LABORDO</h3>
+                <p class="role">CONTENT CREATOR</p>
+                <p>Crafting engaging stories, visuals, and ideas to bring Pawtastic to life.</p>
+            </div>
+            <div class="member card slide-up">
+                <img src="profile4.jpg" alt="Profile">
+                <h3>AARON FERRER</h3>
+                <p class="role">CONTENT CREATOR</p>
+                <p>Crafting engaging stories, visuals, and ideas to bring Pawtastic to life.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tools" class="tools fade-in">
+        <h2 class="section-title">Tools</h2>
+        <div class="tool-grid">
+            <span class="tool">HTML</span>
+            <span class="tool">CSS</span>
+            <span class="tool">GITHUB</span>
+            <span class="tool">GIT</span>
+            <span class="tool">VERCEL</span>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title fade-in">Projects</h2>
+        <div class="project-grid">
+
+            <div class="project-card slide-up">
+                <img src="pawcare.png" alt="PawCare Tracker">
+                <h3>PawCare Tracker</h3>
+                <p>A pet-care scheduler helping owners track feeding, grooming, and vet reminders with a friendly UI.</p>
+            </div>
+
+            <div class="project-card slide-up">
+                <img src="pawgallery.png" alt="PawGallery">
+                <h3>PawGallery</h3>
+                <p>A playful pet photo gallery with smooth sliders and animations for showcasing fluffy friends.</p>
+            </div>
+
+            <div class="project-card slide-up">
+                <img src="pawrescue.png" alt="PawRescue Connect">
+                <h3>PawRescue Connect</h3>
+                <p>A rescue-themed project where users can browse adoptable pets using modern card-based UI.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact fade-in">
+        <h2>Let's Build Something Paw-some</h2>
+        <p>📧 pawtastic4@gmail.com</p>
+        <p>📱 090987654321</p>
+    </section>
+
+    <footer>
+        <p>Pawtastic © 2025</p>
+    </footer>
+
+<script>
+function toggleMenu(){
+    document.querySelector(".nav-links").classList.toggle("open");
+}
+</script>
+
+</body>
+</html>
